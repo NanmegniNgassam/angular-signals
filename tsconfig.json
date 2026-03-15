@@ -11,6 +11,9 @@
     "skipLibCheck": true,
     "isolatedModules": true,
     "experimentalDecorators": true,
+    "paths": {
+      "pisoft-animations": ["./dist/pisoft-animations"]
+    },
     "importHelpers": true,
     "target": "ES2022",
     "module": "preserve"
@@ -28,6 +31,18 @@
     },
     {
       "path": "./tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/pisoft-animations/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/pisoft-animations/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/pisoft-backoffice/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/pisoft-backoffice/tsconfig.spec.json"
     }
   ]
 }
